@@ -1,0 +1,6 @@
+{
+  "name": "GÖSHT Burger & Grill — Burger Builder",
+  "description": "GÖSHT Burger & Grill uchun 5 bosqichli professional burger konstruktori. Non, go'sht, sabzavotlar, pishloqlar va souslarni o'zingiz tanlab, ideal burgerni yarating.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
